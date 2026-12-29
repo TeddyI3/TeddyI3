@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 420" role="img" aria-labelledby="t">
+<title id="t">Scan of d4m0cl3: Federico Tedeschi, Penetration Tester and Cybersecurity Engineer</title>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono","DejaVu Sans Mono",monospace;font-size:28px;fill:#E6EDF3;white-space:pre}
+.dim{fill:#9198A1}.ac{fill:#4DB6B1}.b{font-weight:700}
+.mask,.cur{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono","DejaVu Sans Mono",monospace;font-size:28px;opacity:0}
+@media (prefers-reduced-motion:no-preference){
+.in{animation:in .3s ease-out both}
+.mask{animation:type .9s steps(16) .2s both}
+.cur{animation:type .9s steps(16) .2s both}
+}
+@keyframes in{from{opacity:0}to{opacity:1}}
+@keyframes type{0%{opacity:1;transform:translateX(0)}99.9%{opacity:1}100%{opacity:0;transform:translateX(16ch)}}
+</style>
+<rect x="1" y="1" width="838" height="418" rx="10" fill="#0D1117" stroke="#3D444D" stroke-width="2"/>
+<text x="40" y="48"><tspan class="ac">$</tspan> <tspan class="b">nmap -sV d4m0cl3</tspan></text>
+<rect class="mask" x="73" y="22" width="400" height="34" fill="#0D1117"/>
+<rect class="cur" x="75" y="25" width="14" height="28" fill="#4DB6B1"/>
+<g class="in" style="animation-delay:1.30s"><text class="dim" y="90"><tspan x="40">PORT</tspan><tspan x="210">STATE</tspan><tspan x="330">SERVICE</tspan></text></g>
+<g class="in" style="animation-delay:1.45s"><text y="125"><tspan x="40">443/tcp</tspan><tspan x="210" class="ac">open</tspan><tspan x="330">web app pentest</tspan></text></g>
+<g class="in" style="animation-delay:1.60s"><text y="158"><tspan x="40">445/tcp</tspan><tspan x="210" class="ac">open</tspan><tspan x="330">internal network pentest</tspan></text></g>
+<g class="in" style="animation-delay:1.75s"><text y="191"><tspan x="40">1080/tcp</tspan><tspan x="210" class="ac">open</tspan><tspan x="330">socks pivoting</tspan></text></g>
+<g class="in" style="animation-delay:1.90s"><text y="224"><tspan x="40">1883/tcp</tspan><tspan x="210" class="ac">open</tspan><tspan x="330">mqtt / iot</tspan></text></g>
+<g class="in" style="animation-delay:2.05s"><text y="257"><tspan x="40">5432/tcp</tspan><tspan x="210" class="ac">open</tspan><tspan x="330">nis2 registry</tspan></text></g>
+<g class="in" style="animation-delay:2.40s"><text class="b" x="40" y="324" style="font-size:42px">Federico Tedeschi</text></g>
+<g class="in" style="animation-delay:2.50s"><text class="ac b" x="40" y="362">Penetration Tester · Cybersecurity Engineer</text></g>
+<g class="in" style="animation-delay:2.60s"><text x="40" y="396">I wrote software before testing it</text></g>
+</svg>
