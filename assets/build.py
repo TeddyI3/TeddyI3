@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Draws the picture of the profile page: Magi's council panel, as its TUI draws it.
+"""Draws the pictures of the profile page the way Magi's TUI draws its council.
 
     python3 assets/build.py          # needs fonttools, brotli and IBM Plex Mono
 
 Two screens made of character cells: magi.svg is 100 columns wide, magi-small.svg 48, for
-phones. Colours and shapes come from Magi (theme.rs, widgets.rs, council.rs in magi-system).
+phones. button-1, 2 and 3.svg are the buttons of the menus. Colours and shapes come from
+Magi (theme.rs, widgets.rs, council.rs in magi-system).
 CSS animation only, no script, fonts embedded as subsets. With "reduce motion" on, the
 screens stand still at the second STILL of the loop.
 """
@@ -51,7 +52,7 @@ def mix(base, over, amount):
 def font_face(weight, chars):
     """A subset as a data URI, renamed inside as the OFL asks of a modified font."""
     path = subprocess.run(['fc-match', '-f', '%{file}', f'IBM Plex Mono:{weight}'], capture_output=True, text=True, check=True).stdout
-    font, o = TTFont(path), subset.Options()
+    font, o = TTFont(path, recalcTimestamp=False), subset.Options()
     o.flavor, o.layout_features, o.hinting, o.name_IDs, o.notdef_outline = 'woff2', [], False, [0, 1, 2, 4, 6, 13, 14], True
     s = subset.Subsetter(o)
     s.populate(text=chars)
@@ -302,6 +303,16 @@ text{{font:400 {CW / .6:.3f}px m,'IBM Plex Mono','DejaVu Sans Mono',Menlo,Consol
         print(f'{self.name}.svg {len(out) // 1024} KB')
 
 
+def button(who):
+    """widgets.rs, button(): `[s] Safer version`. Here it is the closed menu of a node."""
+    name, number, own, *_ = NODES[who]
+    s = Screen(f'button-{number}', 17, 2)
+    s.add(f'<rect x=".8" y=".8" width="{s.w - 1.6}" height="{s.h - 1.6}" rx="7.2" fill="none" stroke="{own}" stroke-width="1.6"/>')
+    label = f'[{number}] {name}'
+    s.text((17 - len(label)) / 2, .5, label, own, True)
+    s.save(name)
+
+
 TITLE = ("Magi's terminal: a command is typed, three nodes vote on it, pentester 1, developer 2 and human 3. "
          'The first vote blocks it, the fix gets it approved.')
 
@@ -333,3 +344,6 @@ s.session(2, 26)
 s.prompt(0, 34, 48)
 s.bar(37, 48, KEYS, '')
 s.save(TITLE)
+
+for who in NODES:
+    button(who)

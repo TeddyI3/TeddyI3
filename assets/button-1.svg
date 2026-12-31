@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 42" role="img" aria-labelledby="t" xml:space="preserve">
+<title id="t">PENTESTER</title>
+<style>
+@font-face{font-family:m;font-weight:400;src:url(data:font/woff2;base64,d09GMgABAAAAAAI0AA0AAAAABLAAAAHkAAIBBgAAAAAAAAAAAAAAAAAAAAAAAAAAGyAcMAZgAAQREAooPgE2AiQDBAsEAAQgBYREByAb4wMoLgt4KnmZGyLCiwc/EbbonxI2a6w645UIvt/vt+d+c9QjCY9moZiEyFASMWiqJJpHaPD8r7ncHI8/nXnjDwDL5AI/BH+35GpUkQm3Yoz0+izggUyAHdAOy4P2lpSaqeuOAwy43SDUJIy/L6ADhsljDLLAwsTKEy4Qz3YmY+/Z5OScJL02VKBqhE7b3L56EjV5yDJAoGpWS5FaVz85EvqjEqELfZBPh7EC6S4dEg5cNc4tsliupFqhUkg5l82X9naNWCWyv1w9m4nZfEQ3ISDl0zMmFEHIKatqq2aZFgiQkFBGFZAHKZ+vlVrF64b6RH2g/tIGAimK178HXbT6Kddyb/D6azatOSDSSq6OigSCfPx/kw4BukIDAESsNUJZzZxWybGiyFdwTAAIAz4gabqR+RCK+vxBIyb83960kHsbUplfzOfyKNDT0TUG53auwV6KZVpgKxKB9rQEjEiEfSG2ljss5fBFCFxLJVIPiOtTxMBYv/GJh40EJ6zAI03KtxwJuBERn4UkJGKDTwkbYaB4KCM9dwVuZYJEfnmVww3wskjySYau1iPQr1TuO7HhizEpGsz59M1v4xhXTlv3AJWZUx4qGai1tUkW5ssooFvk+SMtKeZqu3XiStxZBLJbi08DAAAA)}
+@font-face{font-family:m;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAO8AA4AAAAAB3QAAANoAAIBBgAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbIBwwBmAAbBEQCoQ4gzkBNgIkAxgLGAAEIAWEPgcgG+oFKB6D4260YLLEYt6151NQj+efP9RzX3bX4hB1blxLC1ILR6jCESh4iL7PV1f+6h5W91KTirSiR1h3ZgL5SOMEHfNy2/Q/ACfJ/zuVM0iP4xpaQ8fE/77nhY8SkwDP2vYD7vQNuLlU7NsYXfrMsdAiLiISE/ABCFgCUAiOEkHAglAa5Di/tBYqMqABELBggnC86Xq+31P6HdD8aKVuaByc6d1q5C5ADjXlGgFXrCVvMCROpeaEmss5Hk0CAX/94rCMEQamrSP+XybICPEBBKgudw4wxoMCHbCFR8AWmUawwROPw0TJU65SrRZtDShi9T20udcuOumE4w45GEHrD54K5UnZ8AAsAnbAMvgD/APoAgoEweEQYOnKRNGDetKxKlGlEpQeCp2bXBTkbhDtnS0LHJULTQIvyKi63LKXT19i8uLJC0rBLy67TMicSxRcCoXCJtpMG0oJ2umr7IaLL+3645bl17969fBeC703rXbfK7oUsy/m1b30yrS6XUbllHhAiMDT2voGQSagbuAGysDeF4lgYWVioHhcX5lbicrZpWljtmimafaOmYbbj4Unk3MnNp2tKJ25x1RorCFVMTGHZr0XxrgGXVVxi8I14YviqvBl/auJxRnWLYv9d0hcXt0AHEX9PYwXG+ck9dV3NDWPjoifNXHkztGFQptHja3MOK/bVeWKKq5tv1QyLNJYM+L6mEKx1r1FWxM1tDonVTcUzt2MjRl3p42ZhvbfCy/UK852FO96/zVr/RScWjI3V//wwkM9tvzbmAEBFcWJgsC1HR6pf1UC/x3mez9l4Pd4Eo3A5qxcXgShxgEC3Qz+oR4QyLdyQZAe/TMM3EtTqtQQgYY7jTYELBobR6dZA814pKsGPIFAiEDNhKPSX5WpRMHfVOIWhtW/7i42R5CjR68p+lmZWUiYaJGiJGCKZCvD5OjRr1c4JouDA/OZA5JuZJxRdyIYhKus0MPEipwRyvToHrhs3WGjoIJYy8Iaa+bLKGFqzChx0abZzKY7GOoZdeeDATNJ4AxcfyixXH01ipRiKvQ6auLrpTHcBLM+IhxgNSITJXxw2XzUdGUm1HLSfgm1dBx66GKdJmS06WGWKgElydgCfUlv8SNEdE4fWvWu1QyfJHQIX79uNjVfIV+p85Y8QHuGPwYAAAA=)}
+text{font:400 16.667px m,'IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace;white-space:pre}
+.b{font-weight:700}.m{text-anchor:middle}
+.spin{animation:spin .8s steps(4) infinite}@keyframes spin{100%{transform:rotate(360deg)}}
+.pulse{animation:pulse 1.1s ease-in-out infinite alternate}@keyframes pulse{0%{opacity:0}}
+.blink{animation:blink 1.1s step-end infinite}@keyframes blink{55%{opacity:0}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<clipPath id="all"><path d="M8 0H162q8 0 8 8V34q0 8 -8 8H8q-8 0 -8 -8V8q0 -8 8 -8z"/></clipPath>
+<g clip-path="url(#all)"><path d="M0 0H170V42H0z" fill="#080809"/>
+<rect x=".8" y=".8" width="168.4" height="40.4" rx="7.2" fill="none" stroke="#FF9A1F" stroke-width="1.6"/>
+<text x="20" y="26.1" fill="#FF9A1F" class="b">[1] PENTESTER</text>
+</g>
+</svg>
