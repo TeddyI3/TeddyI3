@@ -45,7 +45,7 @@ Written in Rust. The [security analysis](https://github.com/TeddyI3/magi-system/
 - **Offensive security:** WAPT, ENPT/INPT, vulnerability assessment, red teaming, SSH/SOCKS pivoting, macOS malware analysis
 - **Tools:** Burp Suite Pro, Nmap and NSE, Metasploit, SQLMap, OpenVAS, Recon-ng, GoPhish
 - **Code security:** SAST with SonarQube, SCA with Snyk, secure coding, hardening
-- **Development:** C#, ASP.NET MVC and Core, Python, SQL, C/C++, Swift (basics), REST APIs, GitLab CI/CD
+- **Development:** C#, ASP.NET MVC and Core, Python, Rust, SQL, C/C++, Swift (basics), REST APIs, GitLab CI/CD
 - **Systems:** Linux, Windows, macOS, Bash, PowerShell, Docker, Caddy, Authelia, Forgejo
 - **LLMs:** orchestration of multiple models, local models with Ollama and llama.cpp
 
