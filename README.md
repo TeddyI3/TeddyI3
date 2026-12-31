@@ -1,64 +1,53 @@
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/magi.svg">
-  <img src="assets/magi.svg" width="100%" alt="A MAGI screen with three linked nodes around the name TeddyI3: pentester 1, in red, developer 2 and human 3.">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/magi.svg"><img src="assets/magi.svg" width="100%" alt="An animated MAGI screen with three linked nodes around the name TeddyI3. An intrusion spreads cell by cell from pentester 1 to developer 2 and human 3, then it is reported and fixed."></picture>
 </p>
 
-**I wrote software before testing it.** I'm Federico Tedeschi, penetration tester and cybersecurity engineer at Secure Network (BV Tech Group) in Rome. I know how an application is built, where it tends to break and which fix is realistic for the people who maintain it.
+**I wrote software before testing it.** I'm Federico Tedeschi, penetration tester and cybersecurity engineer at Secure Network (BV Tech Group) in Rome.
 
-Three nodes, one person. Open one:
+<!-- Images that are buttons or have no link sit in <picture>: GitHub turns a plain image into a link to its file. They are drawn by assets/build.py. -->
 
-<!-- Keep the images inside <picture>: GitHub turns a plain <img> into a link, and a click would no longer open the node. -->
-
-<details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/node-1.svg"><img src="assets/node-1.svg" width="150" align="absmiddle" alt="Pentester 1"></picture> what I do</summary>
+<details open>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/node-1.svg"><img src="assets/node-1.svg" width="93%" align="absmiddle" alt="Pentester 1"></picture></summary>
 <br>
 
-**Penetration Tester** at Secure Network since January 2026: authorized tests for public administration and banking clients, from reconnaissance to report.
+Authorized tests for public administration and banking clients, from reconnaissance to report.
 
-- Web applications (WAPT), with the OWASP methodology
-- External and internal networks (ENPT/INPT), with pivoting through SSH and SOCKS
-- Vulnerability assessment and red team-oriented activities
-- Internal tooling, such as a Markdown-to-DOCX report generator
-- Teaching security awareness, with a dedicated track for management
-
-**CTF:** 58th of 589 teams, with Secure Network, at Hack The Box's [Global Cyber Skills Benchmark 2026](https://www.hackthebox.com/events/global-cyber-skills-benchmark-2026): 113/126 challenges solved<br>
-**Tools:** Burp Suite Pro, Nmap and NSE, Metasploit, SQLMap, OpenVAS, Recon-ng, GoPhish<br>
-**Also:** SAST with SonarQube, SCA with Snyk, hardening, macOS malware analysis
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/attack-path.svg"><img src="assets/attack-path.svg" width="100%" alt="The path of a penetration test, step by step. Recon: Nmap, Recon-ng. Web, with the OWASP methodology: Burp Suite, SQLMap. Pivot: SSH, SOCKS. Internal network: Metasploit, OpenVAS. Report: from Markdown to DOCX, with remediation. Also: red team, vulnerability assessment, GoPhish, hardening, SAST with SonarQube, SCA with Snyk, macOS malware analysis, teaching security awareness."></picture>
+</p>
+<p>
+<a href="https://www.hackthebox.com/events/global-cyber-skills-benchmark-2026"><img src="assets/ctf.svg" width="100%" alt="Hack The Box Global Cyber Skills Benchmark 2026, with the Secure Network team: 58th of 589 teams, 113 of 126 challenges solved, 66,750 points."></a>
+</p>
 
 </details>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/node-2.svg"><img src="assets/node-2.svg" width="150" align="absmiddle" alt="Developer 2"></picture> what I build</summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/node-2.svg"><img src="assets/node-2.svg" width="93%" align="absmiddle" alt="Developer 2"></picture></summary>
 <br>
 
-- **[Magi](https://github.com/TeddyI3/magi-system)** · Rust · 2026<br>
-  A terminal shell where a council of three AI models votes on risky commands before they run. No API keys, and the last word is yours. [Security analysis](https://github.com/TeddyI3/magi-system/blob/main/docs/SECURITY.md)
-- **[NIS2 registry](https://github.com/TeddyI3/pw19-nis2-registry)** · PostgreSQL · 2026<br>
-  Assets, services and dependencies of entities under the EU cybersecurity directive, with audit log and CSV export. University project, simulated data
-- **Homelab** · Docker Compose, Caddy, Authelia, Forgejo<br>
-  A VPS I administer myself, with the web apps I write for my own use
-- **[Spartans of the Galaxy](https://github.com/TeddyI3/SpartansOfTheGalaxy)** · JavaScript, three.js · 2021<br>
-  3D models of machines that mine the Moon. Team project for the NASA Space Apps Challenge
-- **[Spectra](https://github.com/TeddyI3/WAVECOMPARER---SPECTRA)** · Python, PyQt5, SciPy · 2020–2021<br>
-  Desktop app that compares the spectra of WAV files
+<p align="center">
+<a href="https://github.com/TeddyI3/magi-system"><img src="assets/card-magi.svg" width="408" alt="Magi, Rust, 2026: a shell where three AI models vote on risky commands before they run."></a>
+<a href="https://github.com/TeddyI3/pw19-nis2-registry"><img src="assets/card-nis2.svg" width="408" alt="NIS2 registry, PostgreSQL, 2026: assets, services and dependencies of entities under the EU cybersecurity directive. University project, simulated data."></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-homelab.svg"><img src="assets/card-homelab.svg" width="408" alt="Homelab: a VPS I administer myself, with Docker Compose, Caddy, Authelia and Forgejo."></picture>
+<a href="https://github.com/TeddyI3/SpartansOfTheGalaxy"><img src="assets/card-spartans.svg" width="408" alt="Spartans of the Galaxy, three.js, 2021: 3D models of machines that mine the Moon. Team project for the NASA Space Apps Challenge."></a>
+<a href="https://github.com/TeddyI3/WAVECOMPARER---SPECTRA"><img src="assets/card-spectra.svg" width="408" alt="Spectra, Python and SciPy, 2020–2021: compares the spectra of WAV files."></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-stack.svg"><img src="assets/card-stack.svg" width="408" alt="Stack: C#, ASP.NET, Python, Rust, SQL, C/C++, Swift (basics), Bash, PowerShell, Docker, GitLab CI/CD, local LLMs with Ollama and llama.cpp."></picture>
+</p>
 
-**Stack:** C#, ASP.NET, Python, Rust, SQL, C/C++, Swift (basics), Bash, PowerShell, Linux, Windows, macOS, Docker, GitLab CI/CD, local LLMs with Ollama and llama.cpp
+Magi comes with its own [security analysis](https://github.com/TeddyI3/magi-system/blob/main/docs/SECURITY.md): threat model, problems found, fixes.
 
 </details>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/node-3.svg"><img src="assets/node-3.svg" width="150" align="absmiddle" alt="Human 3"></picture> how I got here</summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/node-3.svg"><img src="assets/node-3.svg" width="93%" align="absmiddle" alt="Human 3"></picture></summary>
 <br>
 
-- **2026 → Penetration Tester**, Secure Network (BV Tech Group)
-- **2024–2025 Software Development Analyst**, BV Tech, Defense, Space and State Security unit: data collection over MQTT and IoT, static analysis, Linux and Docker
-- **2022–2024 Full-Stack Developer**, Sistemi&Soluzioni: web applications in C#, ASP.NET and Python, databases, secure coding
-
-**Education:** Bachelor's degree in Computer Science for Digital Businesses (L-31), Università Telematica Pegaso, in progress; thesis expected in February 2027<br>
-**Languages:** Italian (native), English C1 (EF SET)<br>
-**Outside work:** CTFs and labs, Linux on an iPhone 8, competitive baseball up to Serie B in the Italian league
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/episodes.svg"><img src="assets/episodes.svg" width="100%" alt="My career as title cards. 2022: full-stack developer at Sistemi&amp;Soluzioni. 2024: software development analyst at BV Tech, Defense, Space and State Security unit. 2026: penetration tester at Secure Network."></picture>
+</p>
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/life.svg"><img src="assets/life.svg" width="100%" alt="Bachelor's degree in Computer Science for Digital Businesses (L-31) at Università Telematica Pegaso, in progress, thesis expected in February 2027. Italian, native; English C1, EF SET. Linux on an iPhone 8. Competitive baseball up to Serie B."></picture>
+</p>
 
 </details>
 
