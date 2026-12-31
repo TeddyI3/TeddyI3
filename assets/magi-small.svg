@@ -1,0 +1,216 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 798" role="img" aria-labelledby="t" xml:space="preserve">
+<title id="t">Magi&#x27;s terminal: a command is typed, three nodes vote on it, pentester 1, developer 2 and human 3. The first vote blocks it, the fix gets it approved.</title>
+<style>
+@font-face{font-family:m;font-weight:400;src:url(data:font/woff2;base64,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)}
+@font-face{font-family:m;font-weight:700;src:url(data:font/woff2;base64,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)}
+text{font:400 16.667px m,'IBM Plex Mono','DejaVu Sans Mono',Menlo,Consolas,monospace;white-space:pre}
+.b{font-weight:700}.m{text-anchor:middle}
+.spin{animation:spin .8s steps(4) infinite}@keyframes spin{100%{transform:rotate(360deg)}}
+.pulse{animation:pulse 1.1s ease-in-out infinite alternate}@keyframes pulse{0%{opacity:0}}
+.blink{animation:blink 1.1s step-end infinite}@keyframes blink{55%{opacity:0}}
+.t0{fill:#7FE3D0;animation:t0 19s step-end infinite}@keyframes t0{0%{fill:#8471B6}15.26%{fill:#B79CFF}21.58%{fill:#7FE3D0}56.84%{fill:#B79CFF}66.32%{fill:#7FE3D0}96.84%{fill:#8471B6}}
+.t1{fill:#1A2421;animation:t1 19s step-end infinite}@keyframes t1{0%{fill:#161317}15.26%{fill:#1F1A23}21.58%{fill:#1A2421}56.84%{fill:#1F1A23}66.32%{fill:#1A2421}96.84%{fill:#161317}}
+.t2{opacity:0;animation:t2 19s step-end infinite}@keyframes t2{0%{opacity:0}15.26%{opacity:1}21.58%{opacity:0}56.84%{opacity:1}66.32%{opacity:0}}
+.t3{opacity:0;animation:t3 19s linear infinite}@keyframes t3{0%{opacity:0}21.58%{opacity:0}21.84%{opacity:.35}24.74%{opacity:.35}25%{opacity:0}100%{opacity:0}}
+.t4{opacity:0;animation:t4 19s linear infinite}@keyframes t4{0%{opacity:0}66.32%{opacity:0}66.58%{opacity:.35}69.47%{opacity:.35}69.74%{opacity:0}100%{opacity:0}}
+.t5{opacity:0;animation:t5 19s step-end infinite}@keyframes t5{0%{opacity:1}15.26%{opacity:0}96.84%{opacity:1}}
+.t6{opacity:0;animation:t6 19s step-end infinite}@keyframes t6{0%{opacity:0}21.58%{opacity:1}56.84%{opacity:0}}
+.t7{opacity:1;animation:t7 19s step-end infinite}@keyframes t7{0%{opacity:0}66.32%{opacity:1}96.84%{opacity:0}}
+.t8{fill:#7FE3D0;animation:t8 19s step-end infinite}@keyframes t8{0%{fill:#5DA295}15.26%{fill:#7FE3D0}33.16%{fill:#FF9A1F}56.84%{fill:#7FE3D0}69.47%{fill:#7FE3D0}96.84%{fill:#5DA295}}
+.t9{fill:#1A2421;animation:t9 19s step-end infinite}@keyframes t9{0%{fill:#141715}15.26%{fill:#19221F}33.16%{fill:#291C0D}56.84%{fill:#19221F}69.47%{fill:#1A2421}96.84%{fill:#141715}}
+.t10{opacity:0;animation:t10 19s step-end infinite}@keyframes t10{0%{opacity:0}15.26%{opacity:1}33.16%{opacity:0}56.84%{opacity:1}69.47%{opacity:0}}
+.t11{opacity:0;animation:t11 19s linear infinite}@keyframes t11{0%{opacity:0}33.16%{opacity:0}33.42%{opacity:.35}36.32%{opacity:.35}36.58%{opacity:0}100%{opacity:0}}
+.t12{opacity:0;animation:t12 19s linear infinite}@keyframes t12{0%{opacity:0}69.47%{opacity:0}69.74%{opacity:.35}72.63%{opacity:.35}72.89%{opacity:0}100%{opacity:0}}
+.t13{opacity:0;animation:t13 19s step-end infinite}@keyframes t13{0%{opacity:0}33.16%{opacity:1}56.84%{opacity:0}}
+.t14{opacity:1;animation:t14 19s step-end infinite}@keyframes t14{0%{opacity:0}69.47%{opacity:1}96.84%{opacity:0}}
+.t15{fill:#7FE3D0;animation:t15 19s step-end infinite}@keyframes t15{0%{fill:#B76F19}15.26%{fill:#FF9A1F}27.37%{fill:#FF5A3C}56.84%{fill:#FF9A1F}63.16%{fill:#7FE3D0}96.84%{fill:#B76F19}}
+.t16{fill:#1A2421;animation:t16 19s step-end infinite}@keyframes t16{0%{fill:#1A130C}15.26%{fill:#261A0D}27.37%{fill:#291510}56.84%{fill:#261A0D}63.16%{fill:#1A2421}96.84%{fill:#1A130C}}
+.t17{opacity:0;animation:t17 19s step-end infinite}@keyframes t17{0%{opacity:0}15.26%{opacity:1}27.37%{opacity:0}56.84%{opacity:1}63.16%{opacity:0}}
+.t18{opacity:0;animation:t18 19s linear infinite}@keyframes t18{0%{opacity:0}27.37%{opacity:0}27.63%{opacity:.35}30.53%{opacity:.35}30.79%{opacity:0}100%{opacity:0}}
+.t19{opacity:0;animation:t19 19s linear infinite}@keyframes t19{0%{opacity:0}63.16%{opacity:0}63.42%{opacity:.35}66.32%{opacity:.35}66.58%{opacity:0}100%{opacity:0}}
+.t20{opacity:0;animation:t20 19s step-end infinite}@keyframes t20{0%{opacity:0}27.37%{opacity:1}56.84%{opacity:0}}
+.t21{opacity:1;animation:t21 19s step-end infinite}@keyframes t21{0%{opacity:0}63.16%{opacity:1}96.84%{opacity:0}}
+.t22{opacity:1;animation:t22 19s step-end infinite}@keyframes t22{0%{opacity:0}15.26%{opacity:1}96.84%{opacity:0}}
+.t23{opacity:1;animation:t23 19s step-end infinite}@keyframes t23{0%{opacity:0}21.58%{opacity:1}96.84%{opacity:0}}
+.t24{opacity:1;animation:t24 19s step-end infinite}@keyframes t24{0%{opacity:0}27.37%{opacity:1}96.84%{opacity:0}}
+.t25{opacity:1;animation:t25 19s step-end infinite}@keyframes t25{0%{opacity:0}33.16%{opacity:1}96.84%{opacity:0}}
+.t26{opacity:1;animation:t26 19s step-end infinite}@keyframes t26{0%{opacity:0}36.84%{opacity:1}96.84%{opacity:0}}
+.t27{opacity:1;animation:t27 19s step-end infinite}@keyframes t27{0%{opacity:0}56.84%{opacity:1}96.84%{opacity:0}}
+.t28{opacity:1;animation:t28 19s step-end infinite}@keyframes t28{0%{opacity:0}72.11%{opacity:1}96.84%{opacity:0}}
+.t29{stroke:#3E3022;animation:t29 19s step-end infinite}@keyframes t29{0%{stroke:#3E3022}8.95%{stroke:#FF5A3C}15.26%{stroke:#FF9A1F}36.84%{stroke:#3E3022}51.05%{stroke:#FF5A3C}56.84%{stroke:#FF9A1F}72.11%{stroke:#3E3022}}
+.t30{opacity:0;animation:t30 19s step-end infinite}@keyframes t30{0%{opacity:0}8.95%{opacity:1}15.26%{opacity:0}51.05%{opacity:1}56.84%{opacity:0}}
+.t31{opacity:0;animation:t31 19s step-end infinite}@keyframes t31{0%{opacity:0}15.26%{opacity:1}21.58%{opacity:0}56.84%{opacity:1}63.16%{opacity:0}}
+.t32{opacity:0;animation:t32 19s step-end infinite}@keyframes t32{0%{opacity:0}21.58%{opacity:1}27.37%{opacity:0}63.16%{opacity:1}66.32%{opacity:0}}
+.t33{opacity:0;animation:t33 19s step-end infinite}@keyframes t33{0%{opacity:0}27.37%{opacity:1}33.16%{opacity:0}66.32%{opacity:1}69.47%{opacity:0}}
+.t34{opacity:0;animation:t34 19s step-end infinite}@keyframes t34{0%{opacity:0}33.16%{opacity:1}36.84%{opacity:0}69.47%{opacity:1}72.11%{opacity:0}}
+.t35{opacity:1;animation:t35 19s step-end infinite}@keyframes t35{0%{opacity:1}5.26%{opacity:0}36.84%{opacity:1}45.26%{opacity:0}72.11%{opacity:1}}
+.type36{transform:translateX(190px);animation:type36 19s steps(19) infinite}@keyframes type36{0%,5.263%{transform:none}12.11%,100%{transform:translateX(190px)}}
+.t36{opacity:0;animation:t36 19s step-end infinite}@keyframes t36{0%{opacity:0}5.26%{opacity:1}15.26%{opacity:0}}
+.type38{transform:translateX(320px);animation:type38 19s steps(32) infinite}@keyframes type38{0%,45.26%{transform:none}53.68%,100%{transform:translateX(320px)}}
+.t37{opacity:0;animation:t37 19s step-end infinite}@keyframes t37{0%{opacity:0}45.26%{opacity:1}56.84%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<clipPath id="all"><path d="M8 0H472q8 0 8 8V790q0 8 -8 8H8q-8 0 -8 -8V8q0 -8 8 -8z"/></clipPath>
+<g clip-path="url(#all)"><path d="M0 0H480V798H0z" fill="#080809"/>
+<path d="M0 0h480v21h-480z" fill="#0E0C0B"/>
+<path d="M0 0h60v21h-60z" fill="#FF9A1F"/>
+<text x="10" y="15.6" fill="#120A02" class="b">MAGI</text>
+<text x="70" y="15.6" fill="#FF9A1F" class="b">council of three</text>
+<text x="350" y="15.6" fill="#CBC3B3">Rome, Italy</text>
+<path d="M20 42h42v7.65h-42zM34 49.35h14v7.65h-14zM34 56.7h14v7.65h-14zM34 64.05h14v7.65h-14zM34 71.4h14v7.65h-14zM34 78.75h14v7.65h-14zM34 86.1h14v7.65h-14zM83 56.7h28v7.65h-28zM76 64.05h14v7.65h-14zM104 64.05h14v7.65h-14zM76 71.4h42v7.65h-42zM76 78.75h14v7.65h-14zM83 86.1h28v7.65h-28zM160 42h14v7.65h-14zM160 49.35h14v7.65h-14zM139 56.7h35v7.65h-35zM132 64.05h14v7.65h-14zM160 64.05h14v7.65h-14zM132 71.4h14v7.65h-14zM160 71.4h14v7.65h-14zM132 78.75h14v7.65h-14zM160 78.75h14v7.65h-14zM139 86.1h35v7.65h-35zM216 42h14v7.65h-14zM216 49.35h14v7.65h-14zM195 56.7h35v7.65h-35zM188 64.05h14v7.65h-14zM216 64.05h14v7.65h-14zM188 71.4h14v7.65h-14zM216 71.4h14v7.65h-14zM188 78.75h14v7.65h-14zM216 78.75h14v7.65h-14zM195 86.1h35v7.65h-35zM244 56.7h14v7.65h-14zM272 56.7h14v7.65h-14zM244 64.05h14v7.65h-14zM272 64.05h14v7.65h-14zM244 71.4h14v7.65h-14zM272 71.4h14v7.65h-14zM244 78.75h14v7.65h-14zM272 78.75h14v7.65h-14zM251 86.1h35v7.65h-35zM272 93.45h14v7.65h-14zM251 100.8h28v7.65h-28zM300 42h28v7.65h-28zM307 49.35h14v7.65h-14zM307 56.7h14v7.65h-14zM307 64.05h14v7.65h-14zM307 71.4h14v7.65h-14zM307 78.75h14v7.65h-14zM300 86.1h28v7.65h-28zM349 42h28v7.65h-28zM342 49.35h14v7.65h-14zM370 49.35h14v7.65h-14zM370 56.7h14v7.65h-14zM356 64.05h21v7.65h-21zM370 71.4h14v7.65h-14zM342 78.75h14v7.65h-14zM370 78.75h14v7.65h-14zM349 86.1h28v7.65h-28z" fill="#FF9A1F"/>
+<text x="20" y="141.6" fill="#ECE6D8" class="b">Federico Tedeschi</text>
+<text x="200" y="141.6" fill="#CBC3B3">· penetration tester</text>
+<path d="M0 168h480v357h-480z" fill="#0E0C0B"/>
+<text x="20" y="204.6" fill="#FF9A1F" class="b">C O U N C I L</text>
+<text x="280" y="204.6" fill="#968B79">3 nodes · 1 person</text>
+<path class="t0" d="M165 231L315 231L345 294L315 357L165 357L135 294Z"/><path class="t1" d="M171.5 238.35L308.5 238.35L335 294L308.5 349.65L171.5 349.65L145 294Z"/>
+<g class="t2"><g class="pulse"><path d="M165 231L315 231L345 294L315 357L165 357L135 294Z" fill="#D4C5EA"/><path d="M171.5 238.35L308.5 238.35L335 294L308.5 349.65L171.5 349.65L145 294Z" fill="#30293C"/></g></g>
+<path class="t3" d="M171.5 238.35L308.5 238.35L335 294L308.5 349.65L171.5 349.65L145 294Z" fill="#7FE3D0"/>
+<path class="t4" d="M171.5 238.35L308.5 238.35L335 294L308.5 349.65L171.5 349.65L145 294Z" fill="#7FE3D0"/>
+<text x="240" y="278.1" fill="#B79CFF" class="b m">DEVELOPER · 2</text>
+<text x="240" y="299.1" fill="#CBC3B3" class="m">builds it</text>
+<g class="t5">
+<circle cx="200" cy="315" r="3.8" fill="none" stroke="#968B79" stroke-width="1.4"/>
+<text x="215" y="320.1" fill="#968B79" class="b">STANDBY</text>
+</g>
+<g class="t2">
+<g transform="translate(205 315)"><g class="spin"><circle r="4.2" fill="none" stroke="#ECE6D8" stroke-width="1.4"/><path d="M0 -4.2a4.2 4.2 0 0 0 0 8.4z" fill="#ECE6D8"/></g></g>
+<text x="220" y="320.1" fill="#ECE6D8" class="b">VOTING</text>
+</g>
+<g class="t6">
+<path d="M190.6 315l3.2 3.6l5.6 -7.6" fill="none" stroke="#7FE3D0" stroke-width="2.2"/>
+<text x="210" y="320.1" fill="#7FE3D0" class="b">APPROVES</text>
+</g>
+<g class="t7">
+<path d="M190.6 315l3.2 3.6l5.6 -7.6" fill="none" stroke="#7FE3D0" stroke-width="2.2"/>
+<text x="210" y="320.1" fill="#7FE3D0" class="b">APPROVES</text>
+</g>
+<path class="t8" d="M50 378L200 378L230 441L200 504L50 504L20 441Z"/><path class="t9" d="M56.5 385.35L193.5 385.35L220 441L193.5 496.65L56.5 496.65L30 441Z"/>
+<g class="t10"><g class="pulse"><path d="M50 378L200 378L230 441L200 504L50 504L20 441Z" fill="#BBE5D4"/><path d="M56.5 385.35L193.5 385.35L220 441L193.5 496.65L56.5 496.65L30 441Z" fill="#253732"/></g></g>
+<path class="t11" d="M56.5 385.35L193.5 385.35L220 441L193.5 496.65L56.5 496.65L30 441Z" fill="#FF9A1F"/>
+<path class="t12" d="M56.5 385.35L193.5 385.35L220 441L193.5 496.65L56.5 496.65L30 441Z" fill="#7FE3D0"/>
+<text x="125" y="425.1" fill="#7FE3D0" class="b m">HUMAN · 3</text>
+<text x="125" y="446.1" fill="#CBC3B3" class="m">explains it</text>
+<g class="t5">
+<circle cx="85" cy="462" r="3.8" fill="none" stroke="#968B79" stroke-width="1.4"/>
+<text x="100" y="467.1" fill="#968B79" class="b">STANDBY</text>
+</g>
+<g class="t10">
+<g transform="translate(90 462)"><g class="spin"><circle r="4.2" fill="none" stroke="#ECE6D8" stroke-width="1.4"/><path d="M0 -4.2a4.2 4.2 0 0 0 0 8.4z" fill="#ECE6D8"/></g></g>
+<text x="105" y="467.1" fill="#ECE6D8" class="b">VOTING</text>
+</g>
+<g class="t13">
+<path d="M65 457l5 5l-5 5l-5 -5z" fill="none" stroke="#FF9A1F" stroke-width="1.8"/>
+<text x="80" y="467.1" fill="#FF9A1F" class="b">CONDITIONAL</text>
+</g>
+<g class="t14">
+<path d="M75.6 462l3.2 3.6l5.6 -7.6" fill="none" stroke="#7FE3D0" stroke-width="2.2"/>
+<text x="95" y="467.1" fill="#7FE3D0" class="b">APPROVES</text>
+</g>
+<path class="t15" d="M280 378L430 378L460 441L430 504L280 504L250 441Z"/><path class="t16" d="M286.5 385.35L423.5 385.35L450 441L423.5 496.65L286.5 496.65L260 441Z"/>
+<g class="t17"><g class="pulse"><path d="M280 378L430 378L460 441L430 504L280 504L250 441Z" fill="#F5C485"/><path d="M286.5 385.35L423.5 385.35L450 441L423.5 496.65L286.5 496.65L260 441Z" fill="#3E280F"/></g></g>
+<path class="t18" d="M286.5 385.35L423.5 385.35L450 441L423.5 496.65L286.5 496.65L260 441Z" fill="#FF5A3C"/>
+<path class="t19" d="M286.5 385.35L423.5 385.35L450 441L423.5 496.65L286.5 496.65L260 441Z" fill="#7FE3D0"/>
+<text x="355" y="425.1" fill="#FF9A1F" class="b m">PENTESTER · 1</text>
+<text x="355" y="446.1" fill="#CBC3B3" class="m">breaks it</text>
+<g class="t5">
+<circle cx="315" cy="462" r="3.8" fill="none" stroke="#968B79" stroke-width="1.4"/>
+<text x="330" y="467.1" fill="#968B79" class="b">STANDBY</text>
+</g>
+<g class="t17">
+<g transform="translate(320 462)"><g class="spin"><circle r="4.2" fill="none" stroke="#ECE6D8" stroke-width="1.4"/><path d="M0 -4.2a4.2 4.2 0 0 0 0 8.4z" fill="#ECE6D8"/></g></g>
+<text x="335" y="467.1" fill="#ECE6D8" class="b">VOTING</text>
+</g>
+<g class="t20">
+<path d="M316.2 458.2l7.6 7.6m0 -7.6l-7.6 7.6" stroke="#FF5A3C" stroke-width="2.2"/>
+<text x="335" y="467.1" fill="#FF5A3C" class="b">DENIES</text>
+</g>
+<g class="t21">
+<path d="M305.6 462l3.2 3.6l5.6 -7.6" fill="none" stroke="#7FE3D0" stroke-width="2.2"/>
+<text x="325" y="467.1" fill="#7FE3D0" class="b">APPROVES</text>
+</g>
+<g class="t22">
+<path d="M22 550.5l5.4 6l-5.4 6" fill="none" stroke="#FF9A1F" stroke-width="2.6"/>
+<text x="40" y="561.6" fill="#ECE6D8" class="b">deploy shop.example</text>
+</g>
+<g class="t23">
+<path d="M20.6 577.5l3.2 3.6l5.6 -7.6" fill="none" stroke="#7FE3D0" stroke-width="2.2"/>
+<text x="40" y="582.6" fill="#B79CFF" class="b">DEVELOPER-2</text>
+<text x="170" y="582.6" fill="#CBC3B3">it works, the tests pass</text>
+</g>
+<g class="t24">
+<path d="M21.2 594.7l7.6 7.6m0 -7.6l-7.6 7.6" stroke="#FF5A3C" stroke-width="2.2"/>
+<text x="40" y="603.6" fill="#FF9A1F" class="b">PENTESTER-1</text>
+<text x="170" y="603.6" fill="#CBC3B3">sessions never expire</text>
+</g>
+<g class="t25">
+<path d="M25 614.5l5 5l-5 5l-5 -5z" fill="none" stroke="#FF9A1F" stroke-width="1.8"/>
+<text x="40" y="624.6" fill="#7FE3D0" class="b">HUMAN-3</text>
+<text x="170" y="624.6" fill="#CBC3B3">report it with the fix</text>
+</g>
+<g class="t26">
+<path d="M20 630h130v21h-130z" fill="#FF5A3C"/>
+<text x="30" y="645.6" fill="#120A02" class="b">BLOCKED 1/3</text>
+<text x="160" y="645.6" fill="#CBC3B3">safer: fix, then deploy</text>
+</g>
+<g class="t27">
+<path d="M22 676.5l5.4 6l-5.4 6" fill="none" stroke="#FF9A1F" stroke-width="2.6"/>
+<text x="40" y="687.6" fill="#ECE6D8" class="b">fix sessions &amp;&amp; retest &amp;&amp; deploy</text>
+</g>
+<g class="t28">
+<path d="M20 693h140v21h-140z" fill="#7FE3D0"/>
+<text x="30" y="708.6" fill="#120A02" class="b">APPROVED 3/3</text>
+<text x="170" y="708.6" fill="#CBC3B3">found, fixed, retested</text>
+</g>
+<path class="t29" d="M10.0 724.5H470.0q5 0 5 5V761.5q0 5 -5 5H10.0q-5 0 -5 -5V729.5q0 -5 5 -5z" fill="none" stroke-width="1.4"/>
+<g class="t30">
+<path d="M20 714h350v21h-350z" fill="#080809"/>
+<text x="30" y="729.6" fill="#FF5A3C">the council will vote · goes live</text>
+</g>
+<g class="t31">
+<path d="M20 714h310v21h-310z" fill="#080809"/>
+<g transform="translate(35 724.5)"><g class="spin"><circle r="4.2" fill="none" stroke="#FF9A1F" stroke-width="1.4"/><path d="M0 -4.2a4.2 4.2 0 0 0 0 8.4z" fill="#FF9A1F"/></g></g>
+<text x="50" y="729.6" fill="#FF9A1F">waiting for the votes · 0/3</text>
+</g>
+<g class="t32">
+<path d="M20 714h310v21h-310z" fill="#080809"/>
+<g transform="translate(35 724.5)"><g class="spin"><circle r="4.2" fill="none" stroke="#FF9A1F" stroke-width="1.4"/><path d="M0 -4.2a4.2 4.2 0 0 0 0 8.4z" fill="#FF9A1F"/></g></g>
+<text x="50" y="729.6" fill="#FF9A1F">waiting for the votes · 1/3</text>
+</g>
+<g class="t33">
+<path d="M20 714h310v21h-310z" fill="#080809"/>
+<g transform="translate(35 724.5)"><g class="spin"><circle r="4.2" fill="none" stroke="#FF9A1F" stroke-width="1.4"/><path d="M0 -4.2a4.2 4.2 0 0 0 0 8.4z" fill="#FF9A1F"/></g></g>
+<text x="50" y="729.6" fill="#FF9A1F">waiting for the votes · 2/3</text>
+</g>
+<g class="t34">
+<path d="M20 714h310v21h-310z" fill="#080809"/>
+<g transform="translate(35 724.5)"><g class="spin"><circle r="4.2" fill="none" stroke="#FF9A1F" stroke-width="1.4"/><path d="M0 -4.2a4.2 4.2 0 0 0 0 8.4z" fill="#FF9A1F"/></g></g>
+<text x="50" y="729.6" fill="#FF9A1F">waiting for the votes · 3/3</text>
+</g>
+<path d="M22 739.5l5.4 6l-5.4 6" fill="none" stroke="#FF9A1F" stroke-width="2.6"/>
+<clipPath id="pmagi-small"><path d="M40 735H469.0v21H40z"/></clipPath><g clip-path="url(#pmagi-small)">
+<text x="60" y="750.6" fill="#968B79" class="t35">a command, or ?? and what you want</text>
+<g class="t36">
+<text x="40" y="750.6" fill="#ECE6D8" class="b">deploy shop.example</text>
+<g class="type36">
+<path d="M40 735h480v21h-480z" fill="#080809"/>
+<path d="M40 736.68h10v17.64h-10z" fill="#FF9A1F"/>
+</g></g>
+<g class="t37">
+<text x="40" y="750.6" fill="#ECE6D8" class="b">fix sessions &amp;&amp; retest &amp;&amp; deploy</text>
+<g class="type38">
+<path d="M40 735h480v21h-480z" fill="#080809"/>
+<path d="M40 736.68h10v17.64h-10z" fill="#FF9A1F"/>
+</g></g>
+<g class="t35">
+<path d="M40 736.68h10v17.64h-10z" fill="#FF9A1F" class="blink"/>
+</g></g>
+<path d="M0 777h480v21h-480z" fill="#0E0C0B"/>
+<text x="20" y="792.6" fill="#FF9A1F" class="b">1</text>
+<text x="40" y="792.6" fill="#CBC3B3">pentester</text>
+<text x="160" y="792.6" fill="#FF9A1F" class="b">2</text>
+<text x="180" y="792.6" fill="#CBC3B3">developer</text>
+<text x="300" y="792.6" fill="#FF9A1F" class="b">3</text>
+<text x="320" y="792.6" fill="#CBC3B3">human</text>
+</g>
+</svg>

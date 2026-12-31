@@ -1,54 +1,56 @@
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/magi.svg"><img src="assets/magi.svg" width="100%" alt="Una schermata MAGI animata con tre nodi collegati intorno al nome TeddyI3. Un’intrusione si propaga casella per casella da pentester 1 a developer 2 e human 3, poi viene segnalata e corretta."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/magi-small.svg"><img src="assets/magi.svg" width="100%" alt="Il terminale di Magi, animato. TeddyI3, Federico Tedeschi, penetration tester. Tre nodi, developer 2, human 3 e pentester 1, votano sul comando «deploy shop.example»: il pentester lo respinge perché le sessioni non scadono mai, e il comando viene bloccato. Dopo la correzione approvano tutti e tre. Hack The Box 2026, con la squadra: 58ª su 589, 113 sfide su 126. Registro: 2022 developer in Sistemi&amp;Soluzioni, 2024 analyst in BV Tech, 2026 pentester in Secure Network."></picture>
 </p>
+
+<!-- L’immagine la disegna assets/build.py, con le forme e i colori della TUI di Magi. -->
 
 **Scrivevo software prima di testarlo.** Sono Federico Tedeschi, penetration tester e cybersecurity engineer in Secure Network (Gruppo BV Tech), a Roma.
 
-<!-- Le immagini che fanno da pulsante o non hanno link stanno in <picture>: GitHub trasforma un’immagine semplice in un link al suo file. Le disegna assets/build.py. -->
-
-<details open>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/node-1.svg"><img src="assets/node-1.svg" width="93%" align="absmiddle" alt="Pentester 1"></picture></summary>
+<details>
+<summary><kbd>1</kbd> <b>PENTESTER</b> · lo rompe</summary>
 <br>
 
 Test autorizzati per clienti della Pubblica Amministrazione e del settore bancario, dalla ricognizione al report.
 
-<p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/attack-path.svg"><img src="assets/attack-path.svg" width="100%" alt="Il percorso di un penetration test, passo per passo. Ricognizione: Nmap, Recon-ng. Web, con metodologia OWASP: Burp Suite, SQLMap. Pivot: SSH, SOCKS. Rete interna: Metasploit, OpenVAS. Report: da Markdown a DOCX, con le correzioni. Inoltre: red team, vulnerability assessment, GoPhish, hardening, SAST con SonarQube, SCA con Snyk, analisi malware macOS, docenza di security awareness."></picture>
-</p>
-<p>
-<a href="https://www.hackthebox.com/events/global-cyber-skills-benchmark-2026"><img src="assets/ctf.svg" width="100%" alt="Hack The Box Global Cyber Skills Benchmark 2026, con la squadra di Secure Network: 58ª su 589 squadre, 113 sfide risolte su 126, 66.750 punti."></a>
-</p>
+<table>
+<tr><td><code>web</code></td><td>metodologia OWASP, Burp Suite, SQLMap</td></tr>
+<tr><td><code>reti</code></td><td>Nmap, Recon-ng, Metasploit, OpenVAS, pivoting via SSH e SOCKS</td></tr>
+<tr><td><code>codice</code></td><td>SonarQube, Snyk</td></tr>
+<tr><td><code>persone</code></td><td>GoPhish, docenza di security awareness</td></tr>
+<tr><td><code>altro</code></td><td>red team, vulnerability assessment, hardening, analisi malware macOS</td></tr>
+<tr><td><code>ctf</code></td><td><a href="https://www.hackthebox.com/events/global-cyber-skills-benchmark-2026">Hack The Box, Global Cyber Skills Benchmark 2026</a>: 58ª su 589 squadre, con Secure Network</td></tr>
+</table>
 
 </details>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/node-2.svg"><img src="assets/node-2.svg" width="93%" align="absmiddle" alt="Developer 2"></picture></summary>
+<summary><kbd>2</kbd> <b>DEVELOPER</b> · lo costruisce</summary>
 <br>
 
-<p align="center">
-<a href="https://github.com/TeddyI3/magi-system"><img src="assets/card-magi.svg" width="408" alt="Magi, Rust, 2026: una shell in cui tre modelli di AI votano sui comandi rischiosi prima che partano."></a>
-<a href="https://github.com/TeddyI3/pw19-nis2-registry"><img src="assets/card-nis2.svg" width="408" alt="Registro NIS2, PostgreSQL, 2026: asset, servizi e dipendenze dei soggetti della direttiva europea sulla cybersicurezza. Progetto universitario, dati simulati."></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-homelab.svg"><img src="assets/card-homelab.svg" width="408" alt="Homelab: un VPS che amministro io, con Docker Compose, Caddy, Authelia e Forgejo."></picture>
-<a href="https://github.com/TeddyI3/SpartansOfTheGalaxy"><img src="assets/card-spartans.svg" width="408" alt="Spartans of the Galaxy, three.js, 2021: modelli 3D di mezzi minerari per la Luna. Progetto di squadra per la NASA Space Apps Challenge."></a>
-<a href="https://github.com/TeddyI3/WAVECOMPARER---SPECTRA"><img src="assets/card-spectra.svg" width="408" alt="Spectra, Python e SciPy, 2020–2021: confronta gli spettri di file WAV."></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-stack.svg"><img src="assets/card-stack.svg" width="408" alt="Stack: C#, ASP.NET, Python, Rust, SQL, C/C++, Swift (basi), Bash, PowerShell, Docker, GitLab CI/CD, LLM in locale con Ollama e llama.cpp."></picture>
-</p>
-
-Magi ha la sua [analisi di sicurezza](https://github.com/TeddyI3/magi-system/blob/main/docs/SECURITY.md): modello delle minacce, problemi trovati, correzioni.
+<table>
+<tr><td><a href="https://github.com/TeddyI3/magi-system"><code>magi</code></a></td><td><b>Rust</b> · tre modelli di AI votano sui comandi rischiosi prima che partano (<a href="https://github.com/TeddyI3/magi-system/blob/main/docs/SECURITY.md">analisi di sicurezza</a>)</td></tr>
+<tr><td><a href="https://github.com/TeddyI3/pw19-nis2-registry"><code>nis2</code></a></td><td><b>PostgreSQL</b> · registro per la direttiva europea: progetto universitario, dati simulati</td></tr>
+<tr><td><code>homelab</code></td><td><b>Docker, Caddy, Authelia, Forgejo</b> · un VPS che amministro io</td></tr>
+<tr><td><a href="https://github.com/TeddyI3/SpartansOfTheGalaxy"><code>spartans</code></a></td><td><b>three.js</b> · mezzi minerari per la Luna: progetto di squadra, NASA Space Apps 2021</td></tr>
+<tr><td><a href="https://github.com/TeddyI3/WAVECOMPARER---SPECTRA"><code>spectra</code></a></td><td><b>Python, SciPy</b> · confronta gli spettri di file WAV</td></tr>
+<tr><td><code>stack</code></td><td>C#, ASP.NET, Python, Rust, SQL, C/C++, Swift (basi), Bash, PowerShell, GitLab CI/CD, LLM in locale con Ollama e llama.cpp</td></tr>
+</table>
 
 </details>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/node-3.svg"><img src="assets/node-3.svg" width="93%" align="absmiddle" alt="Human 3"></picture></summary>
+<summary><kbd>3</kbd> <b>HUMAN</b> · lo spiega</summary>
 <br>
 
-<p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/episodes.svg"><img src="assets/episodes.svg" width="100%" alt="La mia carriera come title card. 2022: full-stack developer in Sistemi&amp;Soluzioni. 2024: software development analyst in BV Tech, Business Unit Difesa, Spazio e Sicurezza dello Stato. 2026: penetration tester in Secure Network."></picture>
-</p>
-<p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/life.svg"><img src="assets/life.svg" width="100%" alt="Laurea triennale in Informatica per le Aziende Digitali (L-31) all’Università Telematica Pegaso, in corso, tesi prevista a febbraio 2027. Italiano madrelingua; inglese C1, EF SET. Linux su un iPhone 8. Baseball agonistico fino alla Serie B."></picture>
-</p>
+<table>
+<tr><td><code>2026</code></td><td><b>Penetration tester</b> · Secure Network</td></tr>
+<tr><td><code>2024</code></td><td><b>Software development analyst</b> · BV Tech, Business Unit Difesa, Spazio e Sicurezza dello Stato</td></tr>
+<tr><td><code>2022</code></td><td><b>Full-stack developer</b> · Sistemi&amp;Soluzioni</td></tr>
+<tr><td><code>laurea</code></td><td>Informatica (L-31), Università Telematica Pegaso: tesi prevista a febbraio 2027</td></tr>
+<tr><td><code>lingue</code></td><td>italiano, inglese C1 (EF SET)</td></tr>
+<tr><td><code>fuori</code></td><td>Linux su un iPhone 8, baseball agonistico fino alla Serie B</td></tr>
+</table>
 
 </details>
 
-[Magi](https://github.com/TeddyI3/magi-system) · [LinkedIn](https://www.linkedin.com/in/federico-tedeschi/) · [English](README.md)
+[Magi, la shell disegnata qui sopra](https://github.com/TeddyI3/magi-system) · [LinkedIn](https://www.linkedin.com/in/federico-tedeschi/) · [English](README.md)
