@@ -1,124 +1,56 @@
-**English** · [Italiano](README.it.md) · Project to open first: [Magi](https://github.com/TeddyI3/magi-system)
-
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cover-dark.svg">
-  <img src="assets/cover-light.svg" width="740" alt="Terminal running nmap -sV d4m0cl3. Open ports: 443 web app pentest, 445 internal network pentest, 1080 socks pivoting, 1883 mqtt / iot, 5432 nis2 registry. Federico Tedeschi, Penetration Tester · Cybersecurity Engineer. I wrote software before testing it.">
-</picture>
+<img src="assets/cover.svg" width="100%" alt="TeddyI3, Federico Tedeschi: Penetration Tester and Cybersecurity Engineer. Three linked hexagons, in the style of Magi, answer the command whoami: developer 2022–2024, analyst 2024–2025, pentester since 2026.">
 </p>
 
-## Executive summary: who I am
+**English** · [Italiano](README.it.md) · [LinkedIn](https://www.linkedin.com/in/federico-tedeschi/)
 
-I'm **Federico Tedeschi** (`d4m0cl3`), **Penetration Tester and Cybersecurity Engineer** in Rome, Italy: I test web applications and internal and external networks at Secure Network (BV Tech Group). I came to offensive security from software development: more than three years of web applications in C# and ASP.NET, data collection over MQTT and static code analysis. When I test an application I know how it was built, where it tends to break and which fix is realistic for the people who maintain it, so I put as much care into the report as into the test.
+## 概要 Executive summary
 
-**[Magi, a shell where AI models vote on risky commands](https://github.com/TeddyI3/magi-system)** · [LinkedIn](https://www.linkedin.com/in/federico-tedeschi/)
+**I wrote software before testing it.** I'm Federico Tedeschi (`TeddyI3`), penetration tester and cybersecurity engineer at Secure Network (BV Tech Group) in Rome: I test web applications and networks, both internal and external. Before that I spent more than three years in development: web applications in C# and ASP.NET, data collection over MQTT, static code analysis.
 
-## Attack path: my career
+When I test an application I know how it was built, where it tends to break and which fix is realistic for the people who maintain it. I put as much care into the report as into the test.
+
+## 所見 Findings: what I build
+
+### F-01 · [Magi](https://github.com/TeddyI3/magi-system)
+
+A terminal shell where a council of three AI models votes on risky commands before they run.
 
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/attack-path-dark.svg">
-  <img src="assets/attack-path-light.svg" width="740" alt="Three connected steps. 2022, Sistemi&amp;Soluzioni: I write code. 2024, BV Tech: I start analyzing it. 2026, Secure Network: I attack applications and networks.">
-</picture>
+<a href="https://github.com/TeddyI3/magi-system"><img src="assets/magi-vote.svg" width="640" alt="A vote in Magi on git push --force origin main, an irreversible command. Melchior approves. Balthasar denies: it can erase other people's remote commits. Casper sets a condition: the same result is possible in a recoverable way. Blocked, one vote out of three; the user decides. Safer version: git push --force-with-lease origin main."></a>
 </p>
 
-Open a role for the details, most recent first.
+Destructive commands need two votes out of three, irreversible ones all three, and the last word is always yours. Magi works through the CLIs you already have (Claude Code, Codex, Antigravity, Ollama), so it needs no API keys. It can also hand development, testing and security audits to agents that work on a copy of the project: you decide what goes in.
 
-<details>
-<summary><strong>Penetration Tester</strong>, Secure Network S.r.l. (BV Tech Group) · January 2026 – present</summary>
+Written in Rust. The [security analysis](https://github.com/TeddyI3/magi-system/blob/main/docs/SECURITY.md) covers the threat model and the problems found and fixed.
 
-Authorized security tests for public administration and banking clients, from reconnaissance to report delivery.
-
-- Web application penetration testing (WAPT) following the OWASP methodology
-- External and internal network penetration testing (ENPT/INPT), with pivoting through SSH tunnels and SOCKS proxies
-- Vulnerability assessment and red team-oriented activities
-- Technical and executive reports, with evidence and remediation
-- Internal tooling for reporting and delivery, including a Markdown-to-DOCX report generator
-- Teaching on an Information Security Awareness course: 3 sessions of 6 hours, with a dedicated track for management
-
-</details>
-
-<details>
-<summary><strong>Software Development Analyst</strong>, BV Tech S.p.A. · October 2024 – December 2025</summary>
-
-Defense, Space and State Security business unit.
-
-- Applications collecting data from heterogeneous systems for cybersecurity, over MQTT and IoT devices
-- Static code analysis with SonarQube
-- Research in modeling & simulation
-- Administration of Linux servers and of services containerized with Docker
-
-</details>
-
-<details>
-<summary><strong>Full-Stack Developer</strong>, Sistemi&amp;Soluzioni S.r.l. · March 2022 – October 2024</summary>
-
-- Web applications in C#, ASP.NET (MVC and Core) and Python
-- MVC, MVVM and microservice architectures
-- Design, implementation and optimization of relational databases
-- Secure coding: preventing XSS, CSRF and SQL injection
-- Technical support and maintenance
-
-</details>
-
-## Findings: my projects
-
-I still write code: internal tooling at work, my own projects here on GitHub.
-
-### F-01 · Magi
-
-A terminal shell with a council of three AI models, reached through the CLIs already installed (Claude Code, Codex, Antigravity, Ollama), so no API keys are needed. It puts risky commands to a vote before running them: destructive ones need two votes out of three, irreversible ones all three. It can hand development, testing and security audits to agents that work on a copy of the project; the user always decides what to apply.
-
-**Stack:** Rust · 2026<br>
-**Evidence:** [TeddyI3/magi-system](https://github.com/TeddyI3/magi-system)
-
-### F-02 · NIS2 Registry
-
-A relational database that records the assets, services, dependencies and responsibilities of entities under NIS2, the EU cybersecurity directive. It exports to CSV the categorized list of activities and services required by Art. 30 of Italian Legislative Decree 138/2024. Trigger-based audit log, automated tests and technical documentation. It is my university project work; the data is simulated.
-
-**Stack:** PostgreSQL · 2026<br>
-**Evidence:** [TeddyI3/pw19-nis2-registry](https://github.com/TeddyI3/pw19-nis2-registry)
-
-### F-03 · Self-hosted homelab
-
-A VPS I administer myself: Git server, HTTPS reverse proxy and single sign-on in front of the services. It runs the web apps I write for my own use: one for expenses and income, one that tracks my car's data and faults, and a web desktop to manage the server.
-
-**Stack:** Linux · Docker Compose · Caddy · Authelia · Forgejo
-
-### F-04 · Spartans of the Galaxy
-
-Team project for the NASA Space Apps Challenge 2021, "Virtual Planetary Exploration v2.0" challenge: a web page with interactive 3D models of machines that find, mine and haul resources on the Moon.
-
-**Stack:** JavaScript · three.js · 2021<br>
-**Evidence:** [TeddyI3/SpartansOfTheGalaxy](https://github.com/TeddyI3/SpartansOfTheGalaxy)
-
-### F-05 · Spectra
-
-A desktop application that analyzes and compares the spectra of WAV audio files.
-
-**Stack:** Python · PyQt5 · SciPy · 2020–2021<br>
-**Evidence:** [TeddyI3/WAVECOMPARER---SPECTRA](https://github.com/TeddyI3/WAVECOMPARER---SPECTRA)
-
-## Toolkit: my skills
-
-| Area | Skills and tools |
+| ID | Other findings |
 |---|---|
-| **Offensive security** | WAPT, ENPT/INPT, vulnerability assessment, red teaming, SSH/SOCKS pivoting, macOS malware analysis |
-| **Tools** | Burp Suite Pro, Nmap and NSE, Recon-ng, OpenVAS, SQLMap, Metasploit, GoPhish |
-| **Code security** | SAST with SonarQube, SCA with Snyk, secure coding, hardening |
-| **Development** | C#, ASP.NET MVC and Core, Python, SQL, C/C++, Swift (basics), REST APIs, Git, GitFlow, GitLab CI/CD |
-| **Systems** | Linux, Windows, macOS, Bash, Zsh, PowerShell, Docker, VirtualBox, VMware |
-| **Services and protocols** | Caddy, Authelia, Forgejo, MQTT |
-| **LLMs** | Orchestration of multiple models, local models with Ollama and llama.cpp |
+| **F‑02** | **[NIS2 registry](https://github.com/TeddyI3/pw19-nis2-registry)** · PostgreSQL · 2026<br>Assets, services, dependencies and responsibilities of entities under NIS2, the EU cybersecurity directive, with a trigger-based audit log and automated tests. Exports to CSV the categorized list of activities and services required by Art. 30 of Italian Legislative Decree 138/2024. University project, simulated data. |
+| **F‑03** | **Self-hosted homelab** · Docker Compose, Caddy, Authelia, Forgejo<br>A VPS I administer myself: Git server, HTTPS reverse proxy and single sign-on in front of the web apps I write for my own use (expenses, my car's data and faults, a web desktop for the server). |
+| **F‑04** | **[Spartans of the Galaxy](https://github.com/TeddyI3/SpartansOfTheGalaxy)** · JavaScript, three.js · 2021<br>Interactive 3D models of machines that find, mine and haul resources on the Moon. Team project for the NASA Space Apps Challenge. |
+| **F‑05** | **[Spectra](https://github.com/TeddyI3/WAVECOMPARER---SPECTRA)** · Python, PyQt5, SciPy · 2020–2021<br>Desktop app that analyzes and compares the spectra of WAV audio files. |
 
-## Appendix: education, languages, outside work
+## 経路 Attack path: how I got here
 
-**Education**
+1. `TA0001` Initial access · March 2022 – October 2024<br>
+   **Full-Stack Developer**, Sistemi&Soluzioni S.r.l. Web applications in C#, ASP.NET (MVC and Core) and Python, relational databases, secure coding against XSS, CSRF and SQL injection.
+2. `TA0009` Collection · October 2024 – December 2025<br>
+   **Software Development Analyst**, BV Tech S.p.A., Defense, Space and State Security business unit. Software that collects data from heterogeneous systems over MQTT and IoT devices, static analysis with SonarQube, research in modeling and simulation, Linux servers and Docker.
+3. `TA0008` Lateral movement · January 2026 – present<br>
+   **Penetration Tester**, Secure Network S.r.l. (BV Tech Group). Authorized tests for public administration and banking clients, from reconnaissance to report: web applications with the OWASP methodology, external and internal networks with pivoting through SSH and SOCKS, vulnerability assessment, red team-oriented activities. I also write internal tooling, such as a Markdown-to-DOCX report generator, and teach security awareness, with a dedicated track for management.
 
-- **Bachelor's degree in Computer Science for Digital Businesses (L-31)**, Università Telematica Pegaso: since February 2025, thesis expected in February 2027
-- **Computer Science and Digital Communication**, University of Bari Aldo Moro: 2020–2024, not completed
-- **High school diploma, applied sciences**, IIS Maria Pia, Taranto: 2013–2018
+## 装備 Toolkit
 
-**Languages:** Italian (native), English C1 (EF SET).
+- **Offensive security:** WAPT, ENPT/INPT, vulnerability assessment, red teaming, SSH/SOCKS pivoting, macOS malware analysis
+- **Tools:** Burp Suite Pro, Nmap and NSE, Metasploit, SQLMap, OpenVAS, Recon-ng, GoPhish
+- **Code security:** SAST with SonarQube, SCA with Snyk, secure coding, hardening
+- **Development:** C#, ASP.NET MVC and Core, Python, SQL, C/C++, Swift (basics), REST APIs, GitLab CI/CD
+- **Systems:** Linux, Windows, macOS, Bash, PowerShell, Docker, Caddy, Authelia, Forgejo
+- **LLMs:** orchestration of multiple models, local models with Ollama and llama.cpp
 
-**Outside work:** CTFs and virtualized labs, experiments such as Linux on an iPhone 8, competitive baseball up to Serie B in the Italian league.
+## 付録 Appendix
+
+- **Education:** Bachelor's degree in Computer Science for Digital Businesses (L-31), Università Telematica Pegaso, in progress; thesis expected in February 2027
+- **Languages:** Italian (native), English C1 (EF SET)
+- **Outside work:** CTFs and virtualized labs, experiments such as Linux on an iPhone 8, competitive baseball up to Serie B in the Italian league
