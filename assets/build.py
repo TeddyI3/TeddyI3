@@ -4,8 +4,9 @@
     python3 assets/build.py          # needs fonttools, brotli and IBM Plex Mono
 
 Two screens made of character cells: magi.svg is 100 columns wide, magi-small.svg 48, for
-phones. button-1, 2 and 3.svg are the buttons of the menus. Colours and shapes come from
-Magi (theme.rs, widgets.rs, council.rs in magi-system).
+phones. button-1, 2 and 3.svg are the buttons of the menus, node-1, 2 and 3.svg the small
+hexagons inside them, gap.svg the empty image that keeps their panels apart. Colours and
+shapes come from Magi (theme.rs, widgets.rs, council.rs in magi-system).
 CSS animation only, no script, fonts embedded as subsets. With "reduce motion" on, the
 screens stand still at the second STILL of the loop.
 """
@@ -313,6 +314,12 @@ def button(who):
     s.save(name)
 
 
+def mark(who):
+    """The node's hexagon, small: it opens the title of every panel in a menu."""
+    _, number, own, *_ = NODES[who]
+    (OUT / f'node-{number}.svg').write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 18 16"><path d="M5.2 1.2h7.6L16.8 8l-4 6.8H5.2L1.2 8z" fill="{BG}" stroke="{own}" stroke-width="2"/></svg>\n')
+
+
 TITLE = ("Magi's terminal: a command is typed, three nodes vote on it, pentester 1, developer 2 and human 3. "
          'The first vote blocks it, the fix gets it approved.')
 
@@ -347,3 +354,6 @@ s.save(TITLE)
 
 for who in NODES:
     button(who)
+    mark(who)
+# no size of its own: in the pages it takes the one written in the tag
+(OUT / 'gap.svg').write_text('<svg xmlns="http://www.w3.org/2000/svg"/>\n')
